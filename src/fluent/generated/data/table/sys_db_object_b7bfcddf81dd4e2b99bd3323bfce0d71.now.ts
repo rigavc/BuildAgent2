@@ -12,9 +12,7 @@ export const x_2340392_testlast_xx = Table({
     allowNewFields: false,
     allowUiActions: false,
     allowWebServiceAccess: true,
-    attributes: {
-        enforce_dot_walk_cross_scope_access: true,
-    },
+    attributes: {},
     display: 'yy',
     label: 'XX',
     name: 'x_2340392_testlast_xx',
@@ -24,4 +22,5 @@ export const x_2340392_testlast_xx = Table({
             maxLength: 40,
         }),
     },
+    dbObjectId: true,
 })

@@ -17,6 +17,10 @@ declare global {
                         table: 'sys_script_client'
                         id: '558614bc15ed4e48b48209ad65bff3a5'
                     }
+                    dec35ef8c341531044def71d050131a2: {
+                        table: 'sys_app_info'
+                        id: 'dec35ef8c341531044def71d050131a2'
+                    }
                     package_json: {
                         table: 'sys_module'
                         id: '1a5acaa6a600414cbaba84dd8c7eb2ad'
@@ -27,6 +31,24 @@ declare global {
                     }
                 }
                 composite: [
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '1f0ecdfb1f1645e092cee78dde222e59'
+                        key: {
+                            list_id: {
+                                id: 'eb3d1cab4a5c426897c37f48f5f5d074'
+                                key: {
+                                    name: 'x_2340392_testlast_xx'
+                                    view: 'ec48d216038543fc9866e7a39316a53d'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'yy'
+                        }
+                    },
                     {
                         table: 'sys_ui_section'
                         id: '250bc86e6968425ab246fa280903965a'
@@ -43,11 +65,54 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '31dc713fffaa46f7ae7de662b9fdea74'
+                        key: {
+                            list_id: {
+                                id: 'eb3d1cab4a5c426897c37f48f5f5d074'
+                                key: {
+                                    name: 'x_2340392_testlast_xx'
+                                    view: 'ec48d216038543fc9866e7a39316a53d'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'sys_created_on'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '51f38229bf3e4588ade6573411541544'
                         key: {
                             name: 'x_2340392_testlast_xx'
                             element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '55808996c970472e93ee2f74de399acf'
+                        key: {
+                            list_id: {
+                                id: 'eb3d1cab4a5c426897c37f48f5f5d074'
+                                key: {
+                                    name: 'x_2340392_testlast_xx'
+                                    view: 'ec48d216038543fc9866e7a39316a53d'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'sys_created_by'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: '843dfc2b8c3649c494a56f959427e74f'
+                        key: {
+                            name: 'x_2340392_testlast_xx'
                         }
                     },
                     {
@@ -135,6 +200,48 @@ declare global {
                             name: 'x_2340392_testlast_xx'
                             element: 'NULL'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: 'cafe78f98c2d491293bdf4c39238716e'
+                        key: {
+                            list_id: {
+                                id: 'eb3d1cab4a5c426897c37f48f5f5d074'
+                                key: {
+                                    name: 'x_2340392_testlast_xx'
+                                    view: 'ec48d216038543fc9866e7a39316a53d'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'sys_updated_on'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list'
+                        id: 'eb3d1cab4a5c426897c37f48f5f5d074'
+                        key: {
+                            name: 'x_2340392_testlast_xx'
+                            view: {
+                                id: 'ec48d216038543fc9866e7a39316a53d'
+                                key: {
+                                    name: 'x_2340392_testlast_xx_overview'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_view'
+                        id: 'ec48d216038543fc9866e7a39316a53d'
+                        key: {
+                            name: 'x_2340392_testlast_xx_overview'
                         }
                     },
                 ]
